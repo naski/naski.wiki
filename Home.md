@@ -14,11 +14,6 @@ Fonctionnalités :
 - [Chargement de fichiers JSON/YML](config)
 - [Interface de communication avec des bases de données](pdo)
 - Système de "Bundles" pour découper les fonctionnalités en modules
-
-Fonctionnaltés à venir :
 - Système de cache Memcache
 - API de maintenance multi-serveur (git pull, composer update, cleaner...)
 
-## Get started
-Un minimum de pré-requis est nécessaire pour créer un nouveau projet avec Naski Core.  
-Voir projet de démonstration. (En construction)
