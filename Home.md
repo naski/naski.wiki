@@ -2,8 +2,6 @@
 
 ## Présentation
 
-Ce framework met à disposition des fonctionnalités et outils imbriquables, sans l'obligation de les utiliser.
-
 Composants intégrés
 - [Assetic](https://github.com/kriswallsmith/assetic), framework de gestion d'assets
 - [Twig](http://twig.sensiolabs.org/), moteur de template
